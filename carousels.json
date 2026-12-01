@@ -1,0 +1,123 @@
+[
+ {
+  "id": "2026-12-ai-code-security-5-mistakes",
+  "label": "AI-written code security",
+  "caption": "AI wrote the feature. Who checks it before it leaks data? 5 things I look for first in AI-written code. Save this for your next PR review. #cybersecurity #appsec #softwareengineer #aicoding #womenintech",
+  "slides": [
+   {
+    "kind": "hook",
+    "title": "5 security mistakes hiding in AI-written apps",
+    "body": "The demo works. That doesn't mean it's safe to ship."
+   },
+   {
+    "num": 1,
+    "title": "Secrets in the wrong place",
+    "body": "API keys in the repo, the front end or the prompt history. If the model saw the key, treat it as exposed and rotate it."
+   },
+   {
+    "num": 2,
+    "title": "A login with no real authorisation",
+    "body": "Authentication proves who you are. Authorisation decides what you can access. AI tools often skip the second."
+   },
+   {
+    "num": 3,
+    "title": "Trusting the model to validate input",
+    "body": "It might check the input. It might also skip the path you didn't test. Validate on the server, every time."
+   },
+   {
+    "num": 4,
+    "title": "Packages nobody checked",
+    "body": "Invented package names, or real ones you never pinned. Supply chain is part of your attack surface."
+   },
+   {
+    "num": 5,
+    "title": "“Works on my machine” infrastructure",
+    "body": "Public buckets, open security groups, debug routes left on, default credentials in the deploy config."
+   },
+   {
+    "kind": "cta",
+    "title": "Review AI code like a junior wrote it on a deadline.",
+    "body": "Follow for practical security tips for people who build with AI."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-femtech-privacy-basics",
+  "label": "Femtech privacy",
+  "caption": "Building a period, fertility or pregnancy app? Your users are trusting you with some of their most sensitive data. Here's what to get right early. Not legal advice. #femtech #privacy #ukgdpr #womenshealth #startup",
+  "slides": [
+   {
+    "kind": "hook",
+    "title": "Building a femtech app? Read this first.",
+    "body": "Period, fertility and pregnancy data isn't just “user data”."
+   },
+   {
+    "num": 1,
+    "title": "It's usually special category data",
+    "body": "In the UK and EU, health data is held to a higher standard under UK GDPR and the GDPR than an email address."
+   },
+   {
+    "num": 2,
+    "title": "HIPAA isn't your privacy story",
+    "body": "HIPAA is a US law. Many consumer femtech apps aren't covered by it at all, and it doesn't make you lawful in the UK."
+   },
+   {
+    "num": 3,
+    "title": "Collect less",
+    "body": "A cycle tracker doesn't need precise location or your contact list. Only collect what the product truly needs."
+   },
+   {
+    "num": 4,
+    "title": "Be honest about who sees it",
+    "body": "Your team, analytics tools, model providers, hosts and sub-processors. Say it plainly."
+   },
+   {
+    "num": 5,
+    "title": "Design beyond the happy path",
+    "body": "Shared devices, breakups and legal requests are real. Plan for them from the first commit."
+   },
+   {
+    "kind": "cta",
+    "title": "Building in femtech?",
+    "body": "I build secure femtech products with founders. Booking link in bio."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-book-securing-ai-written-code",
+  "label": "New book",
+  "caption": "I wrote a book for the moment after the demo works, when you still don't know if your app is safe to ship. Securing AI-Written Code and Infrastructure is out now on Amazon. #cybersecurity #aisecurity #appsec #softwareengineer #booktok",
+  "slides": [
+   {
+    "kind": "hook",
+    "title": "The demo works. Is it safe to ship?",
+    "body": "I wrote a book about that exact moment."
+   },
+   {
+    "kind": "point",
+    "title": "Securing AI-Written Code and Infrastructure",
+    "body": "A practical guide to finding and preventing vulnerabilities in AI-generated apps and infrastructure."
+   },
+   {
+    "kind": "point",
+    "title": "What's inside",
+    "body": "Authentication and authorisation\nInjection, APIs and input validation\nSecrets, databases and cloud\nSoftware supply chain\nAI-specific threats, including agents"
+   },
+   {
+    "kind": "point",
+    "title": "Built to use, not just read",
+    "body": "Workflows, checklists, prompt libraries, templates and an end-to-end case study."
+   },
+   {
+    "kind": "point",
+    "title": "Who it's for",
+    "body": "Developers, security people and startup founders already building with AI."
+   },
+   {
+    "kind": "cta",
+    "title": "Out now on Amazon.",
+    "body": "Search “Securing AI-Written Code and Infrastructure”. Link in bio."
+   }
+  ]
+ }
+]
