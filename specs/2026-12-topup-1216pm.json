@@ -1,0 +1,40 @@
+[
+ {
+  "out": "posts/2026-12-17-support-inbox-health-data.png",
+  "size": "1200x1200",
+  "kind": "checklist",
+  "label": "Femtech privacy",
+  "title": "Your support inbox holds health data too. Check:",
+  "items": [
+   "Who can read tickets?",
+   "Where do tickets get copied: team chat, AI tools?",
+   "How long do you keep them?",
+   "Do export and deletion requests include the support tool?",
+   "What do your helpdesk vendor's data terms say?"
+  ]
+ },
+ {
+  "out": "posts/2026-12-17-jwt-decode-vs-verify.png",
+  "size": "1200x675",
+  "kind": "code",
+  "label": "API security",
+  "lang_label": "auth.js (jsonwebtoken)",
+  "title": "Decoding a JWT is not verifying it",
+  "code": "// Reads the claims. Checks nothing.\nconst unsafe = jwt.decode(token);\n\n// Checks signature, expiry, audience, issuer.\nconst claims = jwt.verify(token, publicKey, {\n  algorithms: [\"RS256\"],\n  audience: \"my-api\",\n  issuer: \"https://auth.example.com\",\n});"
+ },
+ {
+  "out": "posts/2026-12-18-feature-flag-rollout.png",
+  "size": "1200x1200",
+  "kind": "checklist",
+  "label": "Building for founders",
+  "title": "Ship behind a flag: my rollout routine",
+  "items": [
+   "Build it behind a flag, off by default",
+   "Turn it on for the team first",
+   "Open it to a small group of users",
+   "Watch errors, logs and support messages",
+   "Keep an off switch that needs no deploy",
+   "Remove the flag once it's stable"
+  ]
+ }
+]
