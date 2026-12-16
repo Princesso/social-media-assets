@@ -1,0 +1,8 @@
+[
+ {"out": "posts/2026-12-18-ai-roadmap-15-stages-card.png", "size": "1200x1200", "kind": "checklist", "label": "AI Engineer Roadmap · free on GitHub",
+  "title": "15 stages, from your first line of Python to production",
+  "items": ["Programming and software engineering foundations", "Maths for machine learning", "Machine learning fundamentals", "Deep learning and neural networks", "LLM fundamentals and transformers", "Prompt and context engineering", "LLM APIs, SDKs and structured outputs", "RAG and vector databases", "Agents, tool use and MCP", "Fine-tuning and model adaptation", "Evaluation and observability", "LLMOps: deployment, inference and cost", "Security, safety and responsible AI", "Multimodal AI", "Portfolio, career and interviews"]},
+ {"out": "social/ai-engineer-roadmap-social-preview.png", "size": "1280x640", "kind": "statement", "label": "Free and open source on GitHub",
+  "title": "AI Engineer Roadmap: from zero to production",
+  "sub": "15 stages · 163 curated, link-checked resources (154 free) · projects and checklists · community-maintained"}
+]
